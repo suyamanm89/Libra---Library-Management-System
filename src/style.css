@@ -38,3 +38,60 @@
 .action-btn:hover {
     transform: translateY(-2px);
 }
+
+
+/* CR-04: Task Priority Feature */
+
+/* Priority dropdown */
+#priorityInput {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8D5E5;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #333333;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+#priorityInput:focus {
+    border-color: #7656D6;
+}
+
+/* Priority column */
+.priority {
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Priority badges */
+.priority-high {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background-color: #FCE4E4;
+    color: #C0392B;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.priority-medium {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background-color: #FFF0D5;
+    color: #A66A00;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.priority-low {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background-color: #DDF5E5;
+    color: #21834A;
+    font-size: 12px;
+    font-weight: 600;
+}
