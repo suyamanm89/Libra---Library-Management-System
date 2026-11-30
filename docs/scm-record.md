@@ -70,3 +70,13 @@ Used by Student B to implement input validation.
 
 ### Justification
 The Feature Branch Workflow allows developers to work independently without directly modifying the main branch. It also makes it easier to review, test, and integrate changes while reducing the risk of affecting the stable version of the application.
+## Integration Test – CR-02
+
+Feature: UI Update
+
+Test Results:
+- Page loads: PASS
+- UI works: PASS
+- Existing functionality: PASS
+
+Overall Result: PASS
