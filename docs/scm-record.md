@@ -64,3 +64,10 @@ Test Results:
 - Existing functionality: PASS
 
 Overall Result: PASS
+ 
+## Conflict Resolution Test 
+
+- CR-02 UI: PASS 
+- CR-03 Validation: PASS 
+- Existing functionality: PASS 
+- Overall: PASS  
